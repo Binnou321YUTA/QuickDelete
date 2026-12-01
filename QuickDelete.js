@@ -167,7 +167,7 @@
         id: "quickdelete",
         name: "QuickDelete",
         version: "2.2.1",
-        description: "Hold Backspace and left-click a message to instantly delete it without a confirmation prompt.",
+        description: "Hold Backspace and left-click a message to instantly delete it without a confirmation prompt. Made by @Yuta",
 
         start() {
             if (active) return;
